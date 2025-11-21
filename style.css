@@ -1,0 +1,62 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f7f8fa;
+    padding: 40px;
+}
+form {
+    background: #fff;
+    width: 350px;
+    margin: 20px auto;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+.form-group {
+    margin-bottom: 20px;
+}
+label {
+    display: block;
+    margin-bottom: 6px;
+}
+input[type="text"], input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1.5px solid #ccc;
+    font-size: 15px;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s;
+}
+input.valid {
+    border-color: #30c230;
+}
+input.invalid {
+    border-color: #e53e3e;
+}
+.error-message {
+    color: #e53e3e;
+    font-size: 13px;
+    margin-top: 2px;
+    min-height: 18px;
+    display: block;
+}
+button {
+    width: 100%;
+    font-size: 16px;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background: #228be6;
+    color: white;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+button:disabled {
+    background: #c9d6df;
+    color: #999;
+    cursor: not-allowed;
+}
+button:hover:enabled {
+    background: #155a95;
+}
